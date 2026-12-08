@@ -219,3 +219,10 @@ RoadRisk/
 - SHAP/XGBoost version mismatches degrade to a clear on-page notice (never
   HTTP 500) via the sanitised-booster fallback in
   `services/explainability_service.py`.
+
+
+
+
+
+
+  
